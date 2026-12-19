@@ -33,9 +33,11 @@ Construo APIs e ferramentas internas e levo o projeto até o deploy. Front em Re
 
 ## Stack
 
-**Back-end** <kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>NestJS</kbd> <kbd>MySQL</kbd> <kbd>SQL Server</kbd> <kbd>MongoDB</kbd><br>
-**Front** <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind</kbd><br>
-**Infra** <kbd>Docker</kbd> <kbd>GitHub Actions</kbd>
+**Back-end** <kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>Kotlin</kbd> <kbd>Node.js</kbd> <kbd>NestJS</kbd><br>
+**Dados** <kbd>MySQL</kbd> <kbd>SQL Server</kbd> <kbd>MongoDB</kbd><br>
+**Front e mobile** <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Vite</kbd> <kbd>Tailwind</kbd> <kbd>React Native</kbd> <kbd>Ionic</kbd> <kbd>Capacitor</kbd><br>
+**Build e infra** <kbd>Gradle</kbd> <kbd>Docker</kbd> <kbd>Linux</kbd> <kbd>Nginx</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd><br>
+**Discord** <kbd>JDA</kbd> <kbd>discord.js</kbd>
 
 ---
 
